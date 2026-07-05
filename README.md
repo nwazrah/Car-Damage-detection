@@ -5,12 +5,19 @@
 
 A hybrid computer-vision + LLM system that detects and classifies car damage from a photo (scratches, dents, broken parts) using a fine-tuned **YOLOv8** model, then sends the detections to a **generative AI model (Gemini API)** to produce an approximate repair cost estimate.
 
+<p align="center">
+  <a href="https://huggingface.co/spaces/nawaf11570/car-damage-detection">
+    <img alt="Live Demo" src="https://img.shields.io/badge/%F0%9F%A4%97%20Live%20Demo-Hugging%20Face%20Spaces-blue?style=for-the-badge">
+  </a>
+</p>
+
 ![Sample detection](SIC_PROJECT_16/Evaluation%2BErrorAnalysis(wareef)/YOLO8/Baseline%20Model/test/PredictingOutsideDataset/IMG1.jpg)
 
 ---
 
 ## Table of Contents
 
+- [Live Demo](#live-demo)
 - [Overview](#overview)
 - [Sample Detections](#sample-detections)
 - [System Architecture](#system-architecture)
@@ -22,6 +29,31 @@ A hybrid computer-vision + LLM system that detects and classifies car damage fro
 - [Repository Structure](#repository-structure)
 - [Team & Roles](#team--roles)
 - [Future Improvements](#future-improvements)
+
+---
+
+## Live Demo
+
+**🤗 [Try it live on Hugging Face Spaces →](https://huggingface.co/spaces/nawaf11570/car-damage-detection)**
+
+Upload a photo of a damaged car and get instant bounding-box detections with per-class confidence scores — running the real YOLOv8 model directly (no LLM in this path, so it's fast, free, and has no external API dependency).
+
+<!-- TODO: add a screenshot or short GIF of the Space UI here, e.g.:
+![Demo screenshot](docs/demo-screenshot.png)
+-->
+
+**Run the same demo locally:**
+
+```bash
+git clone https://github.com/nwazrah/Car-Damage-detection.git
+cd Car-Damage-detection/huggingface-space
+pip install -r requirements.txt
+python app.py
+```
+
+Then open the local URL Gradio prints (default `http://127.0.0.1:7860`).
+
+> The full **LLM cost-estimation** step (Gemini/ChatGPT API, see [LLM Cost Estimation](#llm-cost-estimation)) requires your own API key and isn't part of the public demo — the demo focuses on detection only, so anyone can use it with zero setup or cost.
 
 ---
 
