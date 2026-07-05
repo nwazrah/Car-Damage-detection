@@ -1,0 +1,11 @@
+{
+  "precision": 0.7321074843152674,
+  "recall": 0.7367479993213215,
+  "map50": 0.7761693318721531,
+  "map": 0.5038675786107579,
+  "weights": "/content/drive/MyDrive/car_project/weights/BaselineModel/Yolov5Weight/best.pt",
+  "data_yaml": "/content/data_fixed.yaml",
+  "imgsz": 640,
+  "batch_size": 16,
+  "timestamp": "2025-09-08T16:45:21.026586"
+}

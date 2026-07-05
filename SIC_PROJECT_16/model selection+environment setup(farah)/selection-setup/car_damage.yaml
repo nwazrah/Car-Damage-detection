@@ -1,0 +1,36 @@
+ # Car Damage Detection Dataset
+path: C:\Users\DELL\Documents\car-Damage-detection\dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 27
+names:
+- Front-Windscreen-Damage
+- Headlight-Damage
+- Rear-windscreen-Damage
+- RunningBoard-Dent
+- Sidemirror-Damage
+- Signlight-Damage
+- Taillight-Damage
+- bonnet-dent
+- damaged
+- damaged-door
+- damaged-front-bumper
+- damaged-hood
+- damaged-rear-bumper
+- damaged-rear-window
+- damaged-trunk
+- damaged-window
+- damaged-windscreen
+- dent
+- dent-or-scratch
+- doorouter-dent
+- fender-dent
+- front-bumper-dent
+- pillar-dent
+- quaterpanel-dent
+- rear-bumper-dent
+- roof-dent
+- scratch
